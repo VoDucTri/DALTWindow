@@ -1,0 +1,196 @@
+D:\savewindow#\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.csproj.AssemblyReference.cache
+D:\savewindow#\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.Form1.resources
+D:\savewindow#\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.Properties.Resources.resources
+D:\savewindow#\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.csproj.GenerateResource.cache
+D:\savewindow#\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.csproj.CoreCompileInputs.cache
+D:\savewindow#\DoAnWinFX\DoAnWinFX\bin\Debug\DoAnWinFX.exe.config
+D:\savewindow#\DoAnWinFX\DoAnWinFX\bin\Debug\DoAnWinFX.exe
+D:\savewindow#\DoAnWinFX\DoAnWinFX\bin\Debug\DoAnWinFX.pdb
+D:\savewindow#\DoAnWinFX\DoAnWinFX\bin\Debug\EntityFramework.dll
+D:\savewindow#\DoAnWinFX\DoAnWinFX\bin\Debug\EntityFramework.SqlServer.dll
+D:\savewindow#\DoAnWinFX\DoAnWinFX\bin\Debug\EntityFramework.xml
+D:\savewindow#\DoAnWinFX\DoAnWinFX\bin\Debug\EntityFramework.SqlServer.xml
+D:\savewindow#\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.csproj.CopyComplete
+D:\savewindow#\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.exe
+D:\savewindow#\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.pdb
+D:\savewindow#\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.Form2.resources
+D:\savevisua\DoAnWinFX\DoAnWinFX\DoAnWinFX\bin\Debug\DoAnWinFX.exe.config
+D:\savevisua\DoAnWinFX\DoAnWinFX\DoAnWinFX\bin\Debug\DoAnWinFX.exe
+D:\savevisua\DoAnWinFX\DoAnWinFX\DoAnWinFX\bin\Debug\DoAnWinFX.pdb
+D:\savevisua\DoAnWinFX\DoAnWinFX\DoAnWinFX\bin\Debug\EntityFramework.dll
+D:\savevisua\DoAnWinFX\DoAnWinFX\DoAnWinFX\bin\Debug\EntityFramework.SqlServer.dll
+D:\savevisua\DoAnWinFX\DoAnWinFX\DoAnWinFX\bin\Debug\EntityFramework.xml
+D:\savevisua\DoAnWinFX\DoAnWinFX\DoAnWinFX\bin\Debug\EntityFramework.SqlServer.xml
+D:\savevisua\DoAnWinFX\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.csproj.AssemblyReference.cache
+D:\savevisua\DoAnWinFX\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.Properties.Resources.resources
+D:\savevisua\DoAnWinFX\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.csproj.GenerateResource.cache
+D:\savevisua\DoAnWinFX\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.csproj.CoreCompileInputs.cache
+D:\savevisua\DoAnWinFX\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.csproj.CopyComplete
+D:\savevisua\DoAnWinFX\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.exe
+D:\savevisua\DoAnWinFX\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.pdb
+D:\savevisua\DoAnWinFX\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.Home.resources
+D:\savevisua\DoAnWinFX\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.From1.resources
+D:\savevisua\DoAnWinFX\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.form.QLNV.resources
+D:\savevisua\DoAnWinFX\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.form.PhanCong.resources
+D:\savevisua\DoAnWinFX\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.form.DMK.resources
+D:\savevisua\DoAnWinFX\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.form.Order.resources
+D:\savevisua\DoAnWinFX\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.form.AddBan.resources
+D:\savevisua\DoAnWinFX\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.form.DT.resources
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\DoAnWinFX.exe.config
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\DoAnWinFX.exe
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\DoAnWinFX.pdb
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\EntityFramework.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\EntityFramework.xml
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.csproj.AssemblyReference.cache
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.form.AddBan.resources
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.form.DMK.resources
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.form.Order.resources
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.form.PhanCong.resources
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.form.QLNV.resources
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.From1.resources
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.Home.resources
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.Properties.Resources.resources
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.csproj.GenerateResource.cache
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.csproj.CoreCompileInputs.cache
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.csproj.CopyComplete
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.exe
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.pdb
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.form.ThemLoaiMA.resources
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.form.QLMA.resources
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.form.DT.resources
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\EnvDTE.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\stdole.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.RP.Rpday1.resources
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\bin\Debug\RP\Report1.rdlc
+C:\Users\MSI\Downloads\DoAnWinFX (2)\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.RPHoaDon.RPHoa.resources
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\RP\Report1.rdlc
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\DoAnWinFX.exe.config
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\DoAnWinFX.exe
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\DoAnWinFX.pdb
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\EntityFramework.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\EnvDTE.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\stdole.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\EntityFramework.xml
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.csproj.AssemblyReference.cache
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.form.AddBan.resources
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.form.DMK.resources
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.form.DT.resources
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.form.ThemLoaiMA.resources
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.form.Order.resources
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.form.PhanCong.resources
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.form.QLMA.resources
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.form.QLNV.resources
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.From1.resources
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.Home.resources
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.Properties.Resources.resources
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.RPHoaDon.RPHoa.resources
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.RP.Rpday1.resources
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.csproj.GenerateResource.cache
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.csproj.CopyComplete
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.exe
+C:\Users\LENOVO\Documents\LapTrinhW\DALTW\DoAnWinFX\DoAnWinFX\obj\Debug\DoAnWinFX.pdb
